@@ -1,0 +1,620 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "ta-de-e-ming",
+  "episodeId": "ep01",
+  "episodeNumber": 1,
+  "title": "女傅归院",
+  "subtitle": "双魂女傅入昭文院，第一场退名发生在门前。",
+  "source": {
+    "scriptFile": "../../大纲剧本/《她的恶名》第1集互动剧本.md",
+    "updatedFrom": "interactive-script-draft"
+  },
+  "durationMinutes": "12-15",
+  "summary": [
+    "谢微仪奉皇后懿旨入昭文院，外人只看见宫中女傅照常到任。",
+    "沈照微的魂与谢微仪共身，二人必须维持谢微仪身份。",
+    "新陪读林晚萤被当众退名，玩家第一次决定救人、忍耐或暗中留证。",
+    "皇后密令与名册副录失踪，女傅遇害案进入主线。",
+    "马铃声出现，暗处有人试探谢微仪是否记得霜河。"
+  ],
+  "startNodeId": "ep01_s01",
+  "nextEpisodeId": "ep02",
+  "variables": {
+    "evidence": {
+      "label": "证据",
+      "initial": 10,
+      "visible": true,
+      "description": "旧案与女傅案可公开推进的程度。"
+    },
+    "roster": {
+      "label": "名册",
+      "initial": 20,
+      "visible": true,
+      "description": "谢微仪能撬动昭文院名册制度的程度。"
+    },
+    "infamy": {
+      "label": "恶名",
+      "initial": 0,
+      "visible": true,
+      "description": "谢微仪震慑敌人与被围剿的风险。"
+    },
+    "implication": {
+      "label": "牵连",
+      "initial": 0,
+      "visible": true,
+      "description": "无辜者被卷入复仇局的程度。"
+    },
+    "mercy": {
+      "label": "残心",
+      "initial": 70,
+      "visible": true,
+      "description": "沈照微与谢微仪是否保留底线。"
+    },
+    "soulStability": {
+      "label": "双魂稳定",
+      "initial": 50,
+      "visible": true,
+      "description": "两魂能否协作行动。"
+    },
+    "hiddenLine": {
+      "label": "暗线",
+      "initial": 10,
+      "visible": false,
+      "description": "是否识破温令姝过于顺手的证据。"
+    },
+    "tutorCase": {
+      "label": "女傅疑案",
+      "initial": 10,
+      "visible": false,
+      "description": "谢微仪遇害案推进程度。"
+    },
+    "familyPressure": {
+      "label": "家族压力",
+      "initial": 0,
+      "visible": false,
+      "description": "贵女背后家族反扑强度。"
+    },
+    "haremGame": {
+      "label": "后宫棋局",
+      "initial": 0,
+      "visible": false,
+      "description": "是否看懂皇后与裴氏贵人的局。"
+    },
+    "luTrust": {
+      "label": "陆沉舟信任",
+      "initial": "locked",
+      "visible": false,
+      "description": "第9集前不正式开启。"
+    }
+  },
+  "characters": [
+    {
+      "id": "xie-weiyi",
+      "name": "谢微仪",
+      "role": "宫中女傅，公开身份",
+      "publicKnowledge": "皇后派入昭文院的宫仪女傅。"
+    },
+    {
+      "id": "shen-zhaowei",
+      "name": "沈照微",
+      "role": "旧案死者之魂",
+      "publicKnowledge": "外人不知道她存在。"
+    },
+    {
+      "id": "lin-wanying",
+      "name": "林晚萤",
+      "role": "新陪读，旧案镜像",
+      "publicKnowledge": "被当众退名的待裁陪读。"
+    },
+    {
+      "id": "pei-yuluan",
+      "name": "裴玉鸾",
+      "role": "昭文院中心位贵女",
+      "publicKnowledge": "太子妃人选中最有资格竞争者。"
+    },
+    {
+      "id": "wen-lingshu",
+      "name": "温令姝",
+      "role": "怯弱女史，暗线观察者",
+      "publicKnowledge": "皇后身边女史，协助名册事务。"
+    }
+  ],
+  "evidenceCards": [
+    {
+      "id": "E1-01",
+      "title": "女傅印信",
+      "visibleInfo": "谢微仪随身印信仍在。",
+      "hiddenInfo": "凶手不是为了阻止女傅身份入院，而是为了拿走她真正要查的东西。",
+      "reliability": "high",
+      "futureUse": "证明谢微仪遇害不是普通劫财。",
+      "risk": "只能证明案情异常，不能指认执行者。"
+    },
+    {
+      "id": "E1-02",
+      "title": "皇后密令失踪",
+      "visibleInfo": "谢微仪原本携带的皇后密令不见。",
+      "hiddenInfo": "有人知道她奉命复核昭文名册。",
+      "reliability": "high",
+      "futureUse": "连接女傅遇害案、名册复核和皇后棋局。",
+      "risk": "谢微仪无法公开承认密令失踪。"
+    },
+    {
+      "id": "E1-03",
+      "title": "名册副录不见",
+      "visibleInfo": "包袱中只剩空封，副录被取走。",
+      "hiddenInfo": "凶手目标与东宫红笺前后的名册改动有关。",
+      "reliability": "high",
+      "futureUse": "第4集、第8集连接红笺和兰台旧卷。",
+      "risk": "无副录原件，第一集只能作为调查方向。"
+    },
+    {
+      "id": "E1-04",
+      "title": "马铃声",
+      "visibleInfo": "昭文院外突然响起急促马铃，谢微仪身体本能反应。",
+      "hiddenInfo": "执行者或传信者在确认谢微仪是否记得霜河遇袭。",
+      "reliability": "medium",
+      "futureUse": "第2集、第9集连接曹慎与驿路系统。",
+      "risk": "马铃本身不能入罪，只能作为试探线索。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ep01_s01",
+      "type": "scene",
+      "title": "霜河残梦",
+      "location": "霜河驿路",
+      "time": "入院前夜",
+      "visualTone": "冷青河雾，湿纸，车轮压泥，马铃声先于画面出现。",
+      "characters": [
+        "xie-weiyi",
+        "shen-zhaowei"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "黑屏中先响起马铃。铃声急促，像从水面上滚过来。"
+        },
+        {
+          "type": "narration",
+          "text": "一只手攥着宫中密封文袋。马车翻倒，黑衣人没有抢金银，只翻文袋、卷册和袖袋。"
+        },
+        {
+          "type": "narration",
+          "text": "另一个画面闪入：昭文院旧屋，沈照微被人按住右手，炭火映在她眼里。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "画外音・沈照微",
+          "text": "那一夜，我死在昭文院。"
+        },
+        {
+          "type": "narration",
+          "text": "炭火落在她右手边，红光映出退名笺上的朱印。有人在她耳边低声说：认了吧。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "画外音・谢微仪",
+          "text": "那一夜，我死在去昭文院的路上。"
+        },
+        {
+          "type": "narration",
+          "text": "霜河水漫过车轮，谢微仪的手从空文袋旁滑落，指尖沾着泥水。她想喊人，却只吐出一口冷气。"
+        },
+        {
+          "type": "narration",
+          "text": "两段记忆撞在一起。炭火、河水、马铃、朱印，像同时压进同一具身体。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "我的手……还在疼。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "别陷进去。先醒过来。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "谢微仪的眼神先失焦，像还停在河水里；听见马铃后一瞬钉住虚空。她短促吸气，右手本能摸向袖袋，却只摸到空掉的文袋。嘴唇轻张，沈照微的痛感从同一张脸里压上来，下一息又被谢微仪强行收成一个冷点。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "她摸到女傅印信还在时没有松气，反而先看空掉的文袋。呼吸停半拍，指尖按住湿纸边缘，观众能看出凶手要的不是财物。"
+        }
+      ],
+      "nextNodeId": "ep01_s02"
+    },
+    {
+      "id": "ep01_s02",
+      "type": "choice",
+      "title": "昭文门退名",
+      "location": "昭文院正门",
+      "time": "春日清晨",
+      "visualTone": "朱红宫墙，白石台阶，雨后反光，贵女群像像被摆好的花。",
+      "characters": [
+        "xie-weiyi",
+        "shen-zhaowei",
+        "lin-wanying",
+        "pei-yuluan",
+        "wen-lingshu"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "昭文门缓缓打开。林晚萤跪在白石阶下，被迫读出退名评语。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "卫明珠",
+          "text": "林晚萤，举止轻浮，不堪入册。依院规，退名。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "扶她起来。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "你现在扶她，就会让所有人知道你怕这四个字。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "林晚萤看向谢微仪，眼底有求救却不敢喊；她读“不堪入册”前吞咽一次，湿袖被攥出褶，读完后眼神空掉。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "谢微仪本能看向林晚萤的手，又强迫自己把视线移到退名笺。左手压住右袖，像整理衣纹，实际是在压住沈照微前冲。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "裴玉鸾第一次真正看谢微仪。她笑意不变，眼尾温度却退掉，手指轻碰披帛边缘，像整理仪容，也像确认新的对手。"
+        }
+      ],
+      "choices": [
+        {
+          "id": "CH1-01A",
+          "label": "听谢微仪，当众维持女傅体面",
+          "text": "不救人，只让林晚萤读完评语，并要求退名记录按规归档。",
+          "choiceType": "listen_original_soul",
+          "effects": {
+            "soulStability": 5,
+            "mercy": -5,
+            "roster": 3
+          },
+          "flags": [
+            "ep01_gate_stable"
+          ],
+          "resultText": "卫明珠认为谢微仪懂规矩，苏清晏暂时放心，沈照微怨气累积。",
+          "nextNodeId": "ep01_s03"
+        },
+        {
+          "id": "CH1-01B",
+          "label": "听沈照微，直接逼问裴玉鸾",
+          "text": "看向裴玉鸾，问退名评语由谁先起草。",
+          "choiceType": "listen_old_soul",
+          "effects": {
+            "infamy": 8,
+            "soulStability": -8
+          },
+          "flags": [
+            "identity_anomaly_1",
+            "pei_alert_1"
+          ],
+          "resultText": "裴玉鸾第一次正眼看谢微仪，温令姝注意到谢微仪对退名过度敏感。",
+          "nextNodeId": "ep01_s03"
+        },
+        {
+          "id": "CH1-01C",
+          "label": "暗中留证，私下给林晚萤半枚青签",
+          "text": "表面不动，只在经过林晚萤时把青签压进她袖中。",
+          "choiceType": "slow_poison",
+          "effects": {
+            "hiddenLine": 5,
+            "implication": 5
+          },
+          "flags": [
+            "lin_wanying_witness_open"
+          ],
+          "resultText": "林晚萤暂时退场，第2集可回递匿名线索。",
+          "nextNodeId": "ep01_s03"
+        }
+      ]
+    },
+    {
+      "id": "ep01_s03",
+      "type": "choice",
+      "title": "第一堂宫仪课",
+      "location": "含章堂",
+      "time": "上午",
+      "visualTone": "金色天光，屏风，漆案，瓶花，贵女围坐。",
+      "characters": [
+        "xie-weiyi",
+        "shen-zhaowei",
+        "pei-yuluan",
+        "wen-lingshu"
+      ],
+      "blocks": [
+        {
+          "type": "dialogue",
+          "speaker": "谢微仪",
+          "text": "今日不讲拜礼，讲名。名册写你端静，你在京中便端静。名册写你轻浮，你辩到死，也只是轻浮。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "裴玉鸾",
+          "text": "谢女傅初来，便要重问旧名册？"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "她怕了。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "她不是怕旧案。她怕旧案碰到红笺。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "温令姝听见“体面”二字时眼睫停住，余光落到谢微仪右手。她没有抬头，只在袖中按住掌心，像怕自己先露出惊惧。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "谢微仪说“体面二字，最怕只挂在门上”时音量很轻，嘴角没有锋芒，但台阶上下的人都慢了一息。"
+        }
+      ],
+      "choices": [
+        {
+          "id": "CH1-02A",
+          "label": "只讲宫仪，稳住女傅身份",
+          "text": "把话收回礼法，不立刻碰裴玉鸾。",
+          "choiceType": "listen_original_soul",
+          "effects": {
+            "soulStability": 3,
+            "roster": 2
+          },
+          "flags": [
+            "shen_resentment_1"
+          ],
+          "resultText": "苏清晏认为谢微仪识大体，裴玉鸾暂不反扑。",
+          "nextNodeId": "ep01_s04"
+        },
+        {
+          "id": "CH1-02B",
+          "label": "借旧评语试探裴玉鸾",
+          "text": "提到“心术不贞”一类评语，看谁反应最快。",
+          "choiceType": "quick_blade",
+          "effects": {
+            "infamy": 5,
+            "evidence": 3
+          },
+          "flags": [
+            "identity_anomaly_1"
+          ],
+          "resultText": "柳含章和赵清梧有细微反应，温令姝确认谢微仪对旧案敏锐。",
+          "nextNodeId": "ep01_s04"
+        },
+        {
+          "id": "CH1-02C",
+          "label": "要求兰台阁呈近三年退名档",
+          "text": "不点人，只点制度。",
+          "choiceType": "change_roster",
+          "effects": {
+            "roster": 8,
+            "evidence": 5
+          },
+          "flags": [
+            "zheng_alert_1"
+          ],
+          "resultText": "郑月容以卷宗封存为由推迟，兰台阁线提前开启。",
+          "nextNodeId": "ep01_s04"
+        }
+      ]
+    },
+    {
+      "id": "ep01_s04",
+      "type": "scene",
+      "title": "女傅居所",
+      "location": "谢微仪住处",
+      "time": "傍晚",
+      "visualTone": "象牙白帷幕，宫帖，印信，空封，夕光像薄金。",
+      "characters": [
+        "xie-weiyi",
+        "shen-zhaowei"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "谢微仪打开随身匣。女傅印信仍在，宫中告身仍在，装皇后密令的文袋空了，名册副录封皮也空了。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "我要的是她们的命。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "我要知道谁要我的命。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "七个人。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "不止七个。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "郑月容听见“呈近三年退名档”时，眼神极短地冷下来；她袖中按住钥印，脸上仍是兰台掌卷该有的温顺。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "谢微仪看着名册样卷，呼吸慢到近乎没有。沈照微想立刻撕开旧案，她却把朱笔推到案中央，先逼众人把话留下来。"
+        }
+      ],
+      "gainEvidence": [
+        "E1-01",
+        "E1-02",
+        "E1-03"
+      ],
+      "nextNodeId": "ep01_s05"
+    },
+    {
+      "id": "ep01_s05",
+      "type": "choice",
+      "title": "马铃试探",
+      "location": "昭文院侧门外回廊",
+      "time": "黄昏",
+      "visualTone": "夕阳压低，朱墙转暗红，马铃声穿过花树。",
+      "characters": [
+        "xie-weiyi",
+        "shen-zhaowei",
+        "wen-lingshu"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "远处忽然响起急促马铃。谢微仪脚步停住，后颈发冷，本能回头。温令姝刚好看见。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "霜河。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "追。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "马铃声入院时，谢微仪眼神失焦一瞬，又强迫自己看向门外。右手本能摸向后颈，被左手半路按住。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "若她反问马铃来处，声音轻而平；若她假装受惊，尾音故意发虚。不论哪条分支，暗处的人都确认铃声能刺中她。"
+        }
+      ],
+      "choices": [
+        {
+          "id": "CH1-03A",
+          "label": "强忍不动",
+          "text": "继续前行，像没有听见。",
+          "choiceType": "listen_original_soul",
+          "effects": {
+            "soulStability": 3
+          },
+          "flags": [
+            "bell_no_confirm"
+          ],
+          "gainEvidence": [
+            "E1-04"
+          ],
+          "resultText": "试探者无法确认谢微仪是否记得霜河。",
+          "nextNodeId": "ep01_end"
+        },
+        {
+          "id": "CH1-03B",
+          "label": "假装受惊",
+          "text": "扶住廊柱，让对方以为她只是身体虚弱。",
+          "choiceType": "slow_poison",
+          "effects": {
+            "tutorCase": 3
+          },
+          "flags": [
+            "identity_anomaly_1",
+            "wen_observe_1"
+          ],
+          "gainEvidence": [
+            "E1-04"
+          ],
+          "resultText": "温令姝认为谢微仪受惊未愈，但不确定她记得多少。",
+          "nextNodeId": "ep01_end"
+        },
+        {
+          "id": "CH1-03C",
+          "label": "反问马铃来处",
+          "text": "命女使去查侧门外何人牵马。",
+          "choiceType": "investigate",
+          "effects": {
+            "tutorCase": 8,
+            "hiddenLine": 3
+          },
+          "flags": [
+            "killer_alert_1"
+          ],
+          "gainEvidence": [
+            "E1-04"
+          ],
+          "resultText": "女使只查到一名送柴马夫，马夫已离开；试探者很谨慎。",
+          "nextNodeId": "ep01_end"
+        }
+      ]
+    },
+    {
+      "id": "ep01_end",
+      "type": "ending",
+      "title": "昭文罪录",
+      "location": "女傅居所与兰台阁",
+      "time": "深夜",
+      "visualTone": "烛火、白纱手套、青金名册、空文袋，兰台阁旧卷在暗处醒来。",
+      "characters": [
+        "xie-weiyi",
+        "shen-zhaowei",
+        "wen-lingshu"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "谢微仪摘下薄纱手套。这只手完好无损，可右手忽然像被火烫过，指尖蜷起。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "她们害死了我。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "也有人害死了我。"
+        },
+        {
+          "type": "narration",
+          "text": "谢微仪蘸朱砂，在空白纸上落下四个字：昭文罪录。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "温令姝",
+          "text": "旧账都回来了。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "林晚萤藏住青签时呼吸停半拍，不敢回头。她仍跪在昭文院的规矩里，但眼底多了一点活路，也多了一点被卷入的恐惧。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "谢微仪按住旧卷和空封，沈照微的恨让眼神变锋利，又被她压回清醒。镜头最后停在旧卷、空封和女傅印信同框。"
+        }
+      ]
+    }
+  ]
+}

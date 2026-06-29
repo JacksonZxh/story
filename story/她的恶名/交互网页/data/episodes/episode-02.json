@@ -1,0 +1,634 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "ta-de-e-ming",
+  "episodeId": "ep02",
+  "episodeNumber": 2,
+  "title": "第一堂女德课",
+  "subtitle": "女德课表面教贞静，实际复刻旧案围剿。",
+  "source": {
+    "scriptFile": "../../大纲剧本/《她的恶名》第2集互动剧本.md",
+    "updatedFrom": "interactive-script-draft"
+  },
+  "durationMinutes": "12-15",
+  "summary": [
+    "谢微仪正式授第一堂女德课。",
+    "林晚萤被指偷看东宫红笺，裴玉鸾借“越界”定义压人。",
+    "匿名信出现，温令姝暗线开启。",
+    "马铃复响，女傅遇害案继续试探谢微仪。",
+    "裴玉鸾名牌旁出现退名朱砂点。"
+  ],
+  "startNodeId": "ep02_s01",
+  "nextEpisodeId": "ep03",
+  "variables": {
+    "evidence": {
+      "label": "证据",
+      "initial": 13,
+      "visible": true,
+      "description": "本集可获得匿名信、围问记录和马铃复响线索。"
+    },
+    "roster": {
+      "label": "名册",
+      "initial": 23,
+      "visible": true,
+      "description": "开始触碰退名复核。"
+    },
+    "infamy": {
+      "label": "恶名",
+      "initial": 0,
+      "visible": true,
+      "description": "谢微仪是否初显锋芒。"
+    },
+    "implication": {
+      "label": "牵连",
+      "initial": 0,
+      "visible": true,
+      "description": "林晚萤被卷入程度。"
+    },
+    "mercy": {
+      "label": "残心",
+      "initial": 68,
+      "visible": true,
+      "description": "是否把林晚萤当作复仇棋子。"
+    },
+    "soulStability": {
+      "label": "双魂稳定",
+      "initial": 50,
+      "visible": true,
+      "description": "沈照微面对陪读受辱会前冲。"
+    },
+    "hiddenLine": {
+      "label": "暗线",
+      "initial": 12,
+      "visible": false,
+      "description": "温令姝递线是否被识破。"
+    },
+    "tutorCase": {
+      "label": "女傅疑案",
+      "initial": 13,
+      "visible": false,
+      "description": "马铃试探继续推进。"
+    },
+    "familyPressure": {
+      "label": "家族压力",
+      "initial": 0,
+      "visible": false,
+      "description": "裴氏仍在观望。"
+    },
+    "haremGame": {
+      "label": "后宫棋局",
+      "initial": 0,
+      "visible": false,
+      "description": "本集暂不开启。"
+    },
+    "luTrust": {
+      "label": "陆沉舟信任",
+      "initial": "locked",
+      "visible": false,
+      "description": "第9集前不正式开启。"
+    }
+  },
+  "characters": [
+    {
+      "id": "xie-weiyi",
+      "name": "谢微仪",
+      "role": "宫中女傅",
+      "publicKnowledge": "昭文院新任宫仪女傅。"
+    },
+    {
+      "id": "shen-zhaowei",
+      "name": "沈照微",
+      "role": "旧案死者之魂",
+      "publicKnowledge": "外人不知道她存在。"
+    },
+    {
+      "id": "lin-wanying",
+      "name": "林晚萤",
+      "role": "待裁陪读",
+      "publicKnowledge": "被指偷看东宫红笺。"
+    },
+    {
+      "id": "pei-yuluan",
+      "name": "裴玉鸾",
+      "role": "贵女中心位",
+      "publicKnowledge": "太子妃人选中最有资格竞争者。"
+    },
+    {
+      "id": "wen-lingshu",
+      "name": "温令姝",
+      "role": "女史，暗线调度者",
+      "publicKnowledge": "表现怯弱，像是在帮谢微仪。"
+    }
+  ],
+  "evidenceCards": [
+    {
+      "id": "E2-01",
+      "title": "新陪读匿名信",
+      "visibleInfo": "林晚萤收到匿名信：“想活，就照我说的做。”",
+      "hiddenInfo": "信不一定来自谢微仪，更可能是有人故意把林晚萤推入旧案结构。",
+      "reliability": "medium",
+      "futureUse": "开启温令姝暗线，证明有人在调度证据和人。",
+      "risk": "信纸来源不明，不能直接定罪。"
+    },
+    {
+      "id": "E2-02",
+      "title": "马铃复响",
+      "visibleInfo": "女德课前后再次出现急促马铃，谢微仪身体出现反应。",
+      "hiddenInfo": "女傅遇害案执行者仍在确认谢微仪记忆。",
+      "reliability": "medium",
+      "futureUse": "第9集连接曹慎与驿路系统。",
+      "risk": "若谢微仪反应过大，会增加身份异常。"
+    },
+    {
+      "id": "E2-03",
+      "title": "裴玉鸾名牌朱砂点",
+      "visibleInfo": "裴玉鸾寝阁名牌旁出现一点退名朱砂。",
+      "hiddenInfo": "有人在威吓裴玉鸾，也可能是在把谢微仪引向裴玉鸾。",
+      "reliability": "medium",
+      "futureUse": "第4集待选名册旁注和红笺资格危机。",
+      "risk": "朱砂点可能是栽赃或温令姝布点。"
+    },
+    {
+      "id": "E2-04",
+      "title": "女德课围问记录",
+      "visibleInfo": "课堂堂记记录了哪些贵女逼问林晚萤。",
+      "hiddenInfo": "裴玉鸾没有明令害人，却通过提问顺序控制众人。",
+      "reliability": "medium-high",
+      "futureUse": "证明礼法围剿不是偶发冲突，而是昭文院制度化动作。",
+      "risk": "堂记由掌簿誊写，可能被郑月容调换或删改。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ep02_s01",
+      "type": "scene",
+      "title": "女德开课",
+      "location": "含章堂",
+      "time": "春日上午",
+      "visualTone": "金色晨光，牡丹瓶花，屏风上画仕女训诫图。",
+      "characters": [
+        "xie-weiyi",
+        "shen-zhaowei",
+        "pei-yuluan"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "含章堂内，屏风上画着仕女训诫图。所有贵女坐姿端正，连袖摆都像被规矩量过。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "谢微仪",
+          "text": "今日讲贞静。诸位说说，女子何为越界？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "裴玉鸾",
+          "text": "不守本分，妄求非己之物，是越界。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "画外音・沈照微",
+          "text": "当年他们说，我想要的名次、婚配、清白，都不是我该碰的东西。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "谢微仪的视线从裴玉鸾身上移到屏风里的训诫仕女图。她呼吸短了一息，右手在袖中轻轻收紧，脸上仍是女傅听课时的平静。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "她说的，是当年的我。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "也是所有不肯低头的人。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "谢微仪",
+          "text": "那今日便讲，谁来定义“非己”。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "裴玉鸾说“不守本分”时声线轻而清，像在背礼法。她眼神扫过众贵女，确认所有人跟上后才坐下。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "谢微仪听见“非己之物”时，眼神没有落在裴玉鸾脸上，而是落在众人同时低头的一瞬。她知道课堂已经变成围猎场。"
+        }
+      ],
+      "nextNodeId": "ep02_s02"
+    },
+    {
+      "id": "ep02_s02",
+      "type": "choice",
+      "title": "女德课围问",
+      "location": "含章堂",
+      "time": "上午",
+      "visualTone": "暖光不变，堂中央空出一块，像等人跪进去。",
+      "characters": [
+        "xie-weiyi",
+        "shen-zhaowei",
+        "lin-wanying",
+        "pei-yuluan",
+        "wen-lingshu"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "林晚萤被带入堂中。昨日是退名笺，今日是红笺。罪名换了，站位没有换。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "卫明珠",
+          "text": "林晚萤昨夜近红笺斋，被人看见探看东宫红笺。待裁之身，不知避嫌，已是二过。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "林晚萤",
+          "text": "学生没有。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "裴玉鸾",
+          "text": "女傅昨日说，名册经得起复核。那红笺呢？"
+        },
+        {
+          "type": "narration",
+          "text": "一个低位女子站在所有贵女目光中间，等着被定义。谢微仪手指停在女训边缘。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "她们当年也是这样，把一个人推到中间，再让所有人都说她有罪。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "看谁先把话说死。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "林晚萤被带入堂中时先看门，像想逃；再看谢微仪，像不敢再求救。她说“学生没有”时声音比昨日更低。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "柳含章听见“误会二字不能替人脱罪”后，嘴唇微张又合上，手指按住诗稿边缘，完成一次新的沉默。"
+        }
+      ],
+      "choices": [
+        {
+          "id": "CH2-01A",
+          "label": "当场指出林晚萤无罪",
+          "text": "要求拿出红笺斋出入记录，暂止围问。",
+          "choiceType": "mercy",
+          "effects": {
+            "mercy": 8,
+            "implication": -5,
+            "evidence": 3
+          },
+          "flags": [
+            "lin_trust_up"
+          ],
+          "resultText": "林晚萤开始信任谢微仪，但贵女们觉得女傅偏护陪读。",
+          "nextNodeId": "ep02_s03"
+        },
+        {
+          "id": "CH2-01B",
+          "label": "让贵女们继续逼问",
+          "text": "不救林晚萤，观察谁最急着定罪。",
+          "choiceType": "slow_poison",
+          "effects": {
+            "evidence": 8,
+            "implication": 8,
+            "mercy": -8,
+            "soulStability": -5
+          },
+          "flags": [
+            "lin_fear_up",
+            "shen_forward"
+          ],
+          "resultText": "赵清梧、卫明珠、裴玉鸾反应更清楚，林晚萤对谢微仪恐惧加深。",
+          "nextNodeId": "ep02_s03"
+        },
+        {
+          "id": "CH2-01C",
+          "label": "借女德课反问裴玉鸾",
+          "text": "不替林晚萤辩，只问裴玉鸾“越界由谁定”。",
+          "choiceType": "quick_blade",
+          "effects": {
+            "infamy": 5,
+            "familyPressure": 3,
+            "evidence": 5
+          },
+          "flags": [
+            "pei_alert_2"
+          ],
+          "resultText": "裴玉鸾首次被迫解释自己的规则，裴氏线提前起波。",
+          "nextNodeId": "ep02_s03"
+        }
+      ]
+    },
+    {
+      "id": "ep02_s03",
+      "type": "scene",
+      "title": "慎言反杀",
+      "location": "含章堂",
+      "time": "上午",
+      "visualTone": "阳光压在案上，朱笔、堂记、名册样卷同框。",
+      "characters": [
+        "xie-weiyi",
+        "pei-yuluan"
+      ],
+      "blocks": [
+        {
+          "type": "dialogue",
+          "speaker": "谢微仪",
+          "text": "既然女子当慎言，诸位方才哪一句，愿意写进名册？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "裴玉鸾",
+          "text": "谢女傅是要为一个陪读，记贵女的过？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "谢微仪",
+          "text": "我只记话。至于话里有没有过，名册会看。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "谢微仪把朱笔轻轻推到案中央，动作极慢。她说“哪一句愿意写进名册”时音量不高，但众贵女先看堂记，再看彼此。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "赵清梧笑意僵住半息，又很快恢复热络。她没有道歉，只把眼神从林晚萤身上移开，像这事从没发生过。"
+        }
+      ],
+      "gainEvidence": [
+        "E2-04"
+      ],
+      "nextNodeId": "ep02_s04"
+    },
+    {
+      "id": "ep02_s04",
+      "type": "choice",
+      "title": "匿名信处理",
+      "location": "含章堂后侧廊",
+      "time": "课后",
+      "visualTone": "廊下花影碎，远处课堂仍亮，侧廊偏冷。",
+      "characters": [
+        "xie-weiyi",
+        "shen-zhaowei",
+        "lin-wanying",
+        "wen-lingshu"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "林晚萤从袖中摸出一张折得极小的纸。纸上只有一句：想活，就照我说的做。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "温令姝",
+          "text": "林姑娘昨日受惊，今日又被问话，怕是有人趁乱递了脏东西。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "谢微仪",
+          "text": "你怎么知道是递？"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "温令姝递匿名信时不正视谢微仪，只用余光看她手指碰到信的一瞬。递出的手先伸三分，又像害怕般收回一分。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "谢微仪捏住信纸边缘，沈照微的狠意先压上来：可以用林晚萤钓人。下一息，谢微仪把呼吸压慢，没有立刻拆信。"
+        }
+      ],
+      "choices": [
+        {
+          "id": "CH2-02A",
+          "label": "公开匿名信",
+          "text": "将信交给苏清晏，要求查纸源和送信人。",
+          "choiceType": "change_roster",
+          "effects": {
+            "evidence": 6,
+            "roster": 2,
+            "hiddenLine": -3
+          },
+          "flags": [
+            "letter_public"
+          ],
+          "gainEvidence": [
+            "E2-01"
+          ],
+          "resultText": "苏清晏要求低调处理，避免院誉受损；递信者暂时收手。",
+          "nextNodeId": "ep02_s05"
+        },
+        {
+          "id": "CH2-02B",
+          "label": "私藏匿名信，反钓递信者",
+          "text": "只拓下笔迹，原信仍交还林晚萤。",
+          "choiceType": "slow_poison",
+          "effects": {
+            "hiddenLine": 8,
+            "evidence": 4,
+            "soulStability": 3
+          },
+          "flags": [
+            "letter_bait"
+          ],
+          "gainEvidence": [
+            "E2-01"
+          ],
+          "resultText": "温令姝不确定谢微仪是否上钩。",
+          "nextNodeId": "ep02_s05"
+        },
+        {
+          "id": "CH2-02C",
+          "label": "让林晚萤照信行动",
+          "text": "让林晚萤装作被信操控，引出幕后人。",
+          "choiceType": "use_bait",
+          "effects": {
+            "evidence": 8,
+            "implication": 10,
+            "mercy": -10
+          },
+          "flags": [
+            "wen_evidence_dependency_1",
+            "lin_as_bait"
+          ],
+          "gainEvidence": [
+            "E2-01"
+          ],
+          "resultText": "林晚萤成为诱饵，沈照微一时满意，谢微仪明显不安。",
+          "nextNodeId": "ep02_s05"
+        }
+      ]
+    },
+    {
+      "id": "ep02_s05",
+      "type": "choice",
+      "title": "马铃复响",
+      "location": "掌簿房外回廊",
+      "time": "午后",
+      "visualTone": "花影明亮，马铃声突兀，画面从暖转冷。",
+      "characters": [
+        "xie-weiyi",
+        "shen-zhaowei",
+        "wen-lingshu"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "远处又响起急促马铃。这一次铃声只响三下。谢微仪手中堂记险些滑落。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "画外音・谢微仪",
+          "text": "霜河那夜，杀我的人敲过三下车壁。"
+        },
+        {
+          "type": "narration",
+          "text": "一闪而过的记忆里，黑衣人的刀背在车壁上叩了三下。下一瞬，回廊里的马铃声和那三下叩击重叠。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "三下。不是巧合。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "追过去，别让他走。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "女使",
+          "text": "白芷姐姐说，女傅从前最怕急马铃，若院中铃响，记得关窗。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "马铃复响时谢微仪不先看门，而是先看众人反应。茶盏停在半空半息，再自然落下，像什么都没发生。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "温令姝站在回廊另一侧，眼神落在谢微仪手上。她的怯弱表情完整，呼吸却比旁人稳。"
+        }
+      ],
+      "choices": [
+        {
+          "id": "CH2-03A",
+          "label": "强忍不动，按谢微仪旧习惯关窗",
+          "text": "保住生活细节，但错过铃声来源。",
+          "choiceType": "listen_original_soul",
+          "effects": {
+            "soulStability": 3
+          },
+          "flags": [
+            "habit_preserved"
+          ],
+          "gainEvidence": [
+            "E2-02"
+          ],
+          "resultText": "白芷习惯被维持，谢微仪身份更稳。",
+          "nextNodeId": "ep02_end"
+        },
+        {
+          "id": "CH2-03B",
+          "label": "借病遮掩，称途中受惊",
+          "text": "解释身体反应，但让温令姝确认她对马铃敏感。",
+          "choiceType": "cover_identity",
+          "effects": {
+            "tutorCase": 3
+          },
+          "flags": [
+            "identity_anomaly_1",
+            "wen_observe_1"
+          ],
+          "gainEvidence": [
+            "E2-02"
+          ],
+          "resultText": "温令姝相信谢微仪记得一部分霜河。",
+          "nextNodeId": "ep02_end"
+        },
+        {
+          "id": "CH2-03C",
+          "label": "反查侧门马夫",
+          "text": "命女使查当日所有进出马匹。",
+          "choiceType": "investigate",
+          "effects": {
+            "tutorCase": 8,
+            "evidence": 3
+          },
+          "flags": [
+            "killer_alert_1"
+          ],
+          "gainEvidence": [
+            "E2-02"
+          ],
+          "resultText": "查到侧门有一匹驿马短暂停过，但登记名被刮花。",
+          "nextNodeId": "ep02_end"
+        }
+      ]
+    },
+    {
+      "id": "ep02_end",
+      "type": "ending",
+      "title": "朱砂点",
+      "location": "裴玉鸾寝阁外",
+      "time": "夜",
+      "visualTone": "华丽寝阁，松石青花瓶，淡金帷幕，一点朱砂突兀刺眼。",
+      "characters": [
+        "pei-yuluan",
+        "wen-lingshu"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "裴玉鸾回到寝阁。门侧挂着她的名牌，名牌旁多了一点朱砂。"
+        },
+        {
+          "type": "narration",
+          "text": "那不是普通朱砂，是退名朱印的颜色。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "裴玉鸾",
+          "text": "谢微仪。"
+        },
+        {
+          "type": "narration",
+          "text": "窗外有一角衣影掠过，像温令姝，又像只是风吹帷幕。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "裴玉鸾看见名牌旁朱砂点，先钉住那一点红，再极快扫向谢微仪。她笑意消失，又重新挂回脸上。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "裴玉鸾没有问是谁做的，只轻声说“有趣”。袖中的手指掐住名牌边缘，指节发白，步子却仍然稳。"
+        }
+      ],
+      "gainEvidence": [
+        "E2-03"
+      ]
+    }
+  ]
+}

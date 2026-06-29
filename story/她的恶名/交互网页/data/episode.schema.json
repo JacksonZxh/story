@@ -1,0 +1,304 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.story/the-evil-name/episode.schema.json",
+  "title": "InteractiveEpisode",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "projectId",
+    "episodeId",
+    "episodeNumber",
+    "title",
+    "startNodeId",
+    "variables",
+    "characters",
+    "evidenceCards",
+    "nodes"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string"
+    },
+    "projectId": {
+      "type": "string"
+    },
+    "episodeId": {
+      "type": "string"
+    },
+    "episodeNumber": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "scriptFile": {
+          "type": "string"
+        },
+        "updatedFrom": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    },
+    "durationMinutes": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "startNodeId": {
+      "type": "string"
+    },
+    "nextEpisodeId": {
+      "type": "string"
+    },
+    "variables": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "label",
+          "initial",
+          "visible"
+        ],
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "initial": {
+            "type": [
+              "number",
+              "string"
+            ]
+          },
+          "visible": {
+            "type": "boolean"
+          },
+          "description": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "role"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "publicKnowledge": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "evidenceCards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "visibleInfo",
+          "hiddenInfo",
+          "reliability",
+          "futureUse",
+          "risk"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "visibleInfo": {
+            "type": "string"
+          },
+          "hiddenInfo": {
+            "type": "string"
+          },
+          "reliability": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "medium-high",
+              "high"
+            ]
+          },
+          "futureUse": {
+            "type": "string"
+          },
+          "risk": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "nodes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "type",
+          "title",
+          "blocks"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "scene",
+              "choice",
+              "branch",
+              "ending"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          },
+          "time": {
+            "type": "string"
+          },
+          "visualTone": {
+            "type": "string"
+          },
+          "characters": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "blocks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "type",
+                "text"
+              ],
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": [
+                    "narration",
+                    "dialogue",
+                    "innerVoice",
+                    "system",
+                    "evidence",
+                    "identityWarning",
+                    "performance",
+                    "recap"
+                  ]
+                },
+                "speaker": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "gainEvidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "choices": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "label",
+                "text",
+                "nextNodeId"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                },
+                "choiceType": {
+                  "type": "string"
+                },
+                "effects": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "number"
+                  }
+                },
+                "flags": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "gainEvidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "resultText": {
+                  "type": "string"
+                },
+                "nextNodeId": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "nextNodeId": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

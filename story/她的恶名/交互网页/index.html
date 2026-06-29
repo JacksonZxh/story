@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="《她的恶名》1-3集互动影游文字原型"
+    />
+    <title>她的恶名｜互动影游文字原型</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./data/episode-bundle.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="app-topbar">
+        <div class="brand-block">
+          <p class="eyebrow">昭文院旧案 · 双魂女傅</p>
+          <h1>她的恶名</h1>
+        </div>
+        <div class="episode-list" id="episode-list" aria-label="集数"></div>
+        <div class="progress-strip">
+          <p class="episode-kicker" id="episode-kicker">Episode</p>
+          <strong id="story-title">加载中</strong>
+          <span id="story-subtitle" class="story-subtitle"></span>
+        </div>
+        <div class="story-badges" id="story-badges"></div>
+        <div class="top-actions" aria-label="操作">
+          <button class="ghost-button" id="ledger-toggle-button" type="button">
+            档案
+          </button>
+          <button class="ghost-button" id="export-button" type="button">
+            导出
+          </button>
+          <button class="danger-button" id="reset-button" type="button">
+            重置
+          </button>
+        </div>
+      </header>
+
+      <section class="story-panel" id="stage" aria-live="polite" data-scene="academy">
+        <div class="scene-art" aria-hidden="true">
+          <div class="sky-glow"></div>
+          <div class="palace-roof palace-roof-left"></div>
+          <div class="palace-roof palace-roof-center"></div>
+          <div class="palace-roof palace-roof-right"></div>
+          <div class="courtyard-floor"></div>
+          <div class="willow-tree"></div>
+          <div class="petal-layer"></div>
+        </div>
+
+        <div class="scene-meta" id="scene-meta"></div>
+
+        <div class="voiceover-line" id="voiceover-line"></div>
+        <div class="text-stack" id="text-stack"></div>
+        <div class="choice-result" id="choice-result" hidden></div>
+        <div class="choices" id="choices"></div>
+        <div class="continue-row" id="continue-row"></div>
+      </section>
+
+      <aside class="ledger-panel" id="ledger-panel" aria-label="状态记录">
+        <section class="ledger-section">
+          <div class="panel-header compact">
+            <div>
+              <p class="panel-kicker">Variables</p>
+              <h2>变量</h2>
+            </div>
+            <button class="ghost-button small" id="toggle-hidden-button" type="button">
+              暗线
+            </button>
+          </div>
+          <div class="variable-list" id="variable-list"></div>
+        </section>
+
+        <section class="ledger-section">
+          <div class="panel-header compact">
+            <div>
+              <p class="panel-kicker">Evidence</p>
+              <h2 id="evidence-title">证据 0/0</h2>
+            </div>
+          </div>
+          <div class="evidence-list" id="evidence-list"></div>
+        </section>
+
+        <section class="ledger-section">
+          <div class="panel-header compact">
+            <div>
+              <p class="panel-kicker">Route</p>
+              <h2>分支</h2>
+            </div>
+            <span class="route-count" id="route-count-label">0</span>
+          </div>
+          <strong class="current-node" id="current-node-label">-</strong>
+          <div class="route-list" id="route-list"></div>
+          <div class="flag-list" id="flag-list"></div>
+        </section>
+      </aside>
+    </main>
+  </body>
+</html>

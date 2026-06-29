@@ -1,0 +1,701 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "ta-de-e-ming",
+  "episodeId": "ep03",
+  "episodeNumber": 3,
+  "title": "旧案重演",
+  "subtitle": "柳含章必须再次面对同一个选择。",
+  "source": {
+    "scriptFile": "../../大纲剧本/《她的恶名》第3集互动剧本.md",
+    "updatedFrom": "interactive-script-draft"
+  },
+  "durationMinutes": "12-15",
+  "summary": [
+    "昭文院春日诗会，柳含章以新诗压过众人。",
+    "无名旧诗出现在林晚萤书匣中，旧案偷诗结构重现。",
+    "玩家决定公开评诗、观察众人或先查诗源。",
+    "柳含章当年证词底稿和才名排序改动出现。",
+    "柳含章承认私通流言不是她第一个说出，赵清梧线被钩出。"
+  ],
+  "startNodeId": "ep03_s01",
+  "nextEpisodeId": "ep04",
+  "variables": {
+    "evidence": {
+      "label": "证据",
+      "initial": 20,
+      "visible": true,
+      "description": "本集可获得旧诗、证词底稿和才名排序改动。"
+    },
+    "roster": {
+      "label": "名册",
+      "initial": 28,
+      "visible": true,
+      "description": "才名榜与名册利益开始绑定。"
+    },
+    "infamy": {
+      "label": "恶名",
+      "initial": 5,
+      "visible": true,
+      "description": "公开逼证会提高震慑力与围剿风险。"
+    },
+    "implication": {
+      "label": "牵连",
+      "initial": 5,
+      "visible": true,
+      "description": "林晚萤是否继续被旧案复刻牵连。"
+    },
+    "mercy": {
+      "label": "残心",
+      "initial": 65,
+      "visible": true,
+      "description": "是否给柳含章自救机会。"
+    },
+    "soulStability": {
+      "label": "双魂稳定",
+      "initial": 48,
+      "visible": true,
+      "description": "沈照微面对旧友背叛会强烈前冲。"
+    },
+    "hiddenLine": {
+      "label": "暗线",
+      "initial": 15,
+      "visible": false,
+      "description": "温令姝递证是否过于准确。"
+    },
+    "tutorCase": {
+      "label": "女傅疑案",
+      "initial": 15,
+      "visible": false,
+      "description": "本集只保留余波，不主推。"
+    },
+    "familyPressure": {
+      "label": "家族压力",
+      "initial": 0,
+      "visible": false,
+      "description": "柳家与清流夫人席开始介入。"
+    },
+    "haremGame": {
+      "label": "后宫棋局",
+      "initial": 0,
+      "visible": false,
+      "description": "本集暂不开启。"
+    },
+    "luTrust": {
+      "label": "陆沉舟信任",
+      "initial": "locked",
+      "visible": false,
+      "description": "第9集前不正式开启。"
+    }
+  },
+  "characters": [
+    {
+      "id": "xie-weiyi",
+      "name": "谢微仪",
+      "role": "宫中女傅",
+      "publicKnowledge": "以诗会为局，逼柳含章重新选择。"
+    },
+    {
+      "id": "shen-zhaowei",
+      "name": "沈照微",
+      "role": "旧案死者之魂",
+      "publicKnowledge": "外人不知道她存在。"
+    },
+    {
+      "id": "liu-hanzhang",
+      "name": "柳含章",
+      "role": "清流才女，旧案伪证者",
+      "publicKnowledge": "昭文院才名榜首，温婉公正。"
+    },
+    {
+      "id": "lin-wanying",
+      "name": "林晚萤",
+      "role": "旧案镜像",
+      "publicKnowledge": "被人塞入旧诗，可能再次被牵连。"
+    },
+    {
+      "id": "zhao-qingwu",
+      "name": "赵清梧",
+      "role": "流言线钩子",
+      "publicKnowledge": "消息灵通，人人都愿意与她说话。"
+    },
+    {
+      "id": "wen-lingshu",
+      "name": "温令姝",
+      "role": "暗线递证者",
+      "publicKnowledge": "递出证词底稿可能在兰台夹层的线索。"
+    }
+  ],
+  "evidenceCards": [
+    {
+      "id": "E3-01",
+      "title": "无名旧诗",
+      "visibleInfo": "旧诗与柳含章新诗有相似意象，且被塞进林晚萤书匣。",
+      "hiddenInfo": "旧诗是当年沈照微被诬陷偷诗的引线。",
+      "reliability": "medium",
+      "futureUse": "逼柳含章重新作证。",
+      "risk": "单凭旧诗只能制造疑点，不能证明当年伪证。"
+    },
+    {
+      "id": "E3-02",
+      "title": "柳含章当年证词底稿",
+      "visibleInfo": "底稿中有“我确曾见过那封信”的句式。",
+      "hiddenInfo": "柳含章并非临场被逼，她提前准备过证词。",
+      "reliability": "high",
+      "futureUse": "证明柳含章作伪证。",
+      "risk": "柳家可辩称底稿只是“院中代拟”。"
+    },
+    {
+      "id": "E3-03",
+      "title": "才名排序改动",
+      "visibleInfo": "沈照微退名后，柳含章才名榜上升一位。",
+      "hiddenInfo": "她不只是害怕，她从伪证中获利。",
+      "reliability": "high",
+      "futureUse": "把情感背叛升级为名册利益链。",
+      "risk": "排序改动需要与证词时间互证。"
+    },
+    {
+      "id": "E3-04",
+      "title": "清流夫人席评帖",
+      "visibleInfo": "夫人席对柳含章“才德双全”的评语尚未盖定。",
+      "hiddenInfo": "柳含章今日的迟疑会直接影响议亲名声。",
+      "reliability": "medium",
+      "futureUse": "制造柳含章二次选择压力。",
+      "risk": "过度借夫人席施压会提高家族压力。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ep03_s01",
+      "type": "scene",
+      "title": "春日诗会",
+      "location": "昭文院花庭",
+      "time": "春日下午",
+      "visualTone": "桃粉杏花，朱红回廊，隔帘夫人席，诗笺铺在漆案上。",
+      "characters": [
+        "xie-weiyi",
+        "liu-hanzhang",
+        "zhao-qingwu"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "柳含章念完新诗，隔帘后的夫人席传来轻声赞叹。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "赵清梧",
+          "text": "含章姐姐这首，怕是今年才名榜又要稳了。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "柳含章",
+          "text": "诸位抬爱。我只是随手写春景。"
+        },
+        {
+          "type": "narration",
+          "text": "谢微仪没有立刻称赞。她看向诗笺末尾那个“微”字：收笔很轻，像故意避开锋芒。"
+        },
+        {
+          "type": "narration",
+          "text": "沈照微记忆里，旧案那封诗笺上也有同样的收笔。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "这个字，她当年也这样写过。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "不要急。字会说话，人也会。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "柳含章念完诗后不先看谢微仪，而是看隔帘夫人席。听见轻声赞叹，她眼神亮一瞬，又立刻装作谦逊。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "谢微仪没有称赞，只看诗笺末尾那个字。沈照微的记忆从字形里浮上来，眼神先冷，又被谢微仪压住。"
+        }
+      ],
+      "nextNodeId": "ep03_s02"
+    },
+    {
+      "id": "ep03_s02",
+      "type": "choice",
+      "title": "无名旧诗",
+      "location": "花庭侧廊",
+      "time": "诗会中段",
+      "visualTone": "花影遮半廊，书匣、旧纸、杏花瓣同框。",
+      "characters": [
+        "xie-weiyi",
+        "shen-zhaowei",
+        "lin-wanying",
+        "wen-lingshu"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "林晚萤从匣底摸出一张旧纸。纸色泛黄，边角有水痕。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "林晚萤",
+          "text": "女傅，这不是我的。"
+        },
+        {
+          "type": "narration",
+          "text": "旧诗开头写：春风不入深门里。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "画外音・沈照微",
+          "text": "这是我十六岁写的诗。那天之后，它成了我偷诗的罪证。"
+        },
+        {
+          "type": "narration",
+          "text": "旧纸上的水痕和记忆里的泪痕重在一起。年轻的沈照微把诗笺藏进书匣，下一瞬，诗笺出现在众人手里。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "这是我的诗。她们用它杀过我一次。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "谁把你的诗放进她匣里？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "温令姝",
+          "text": "诗会人多，书匣混了也有。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "谢微仪",
+          "text": "你还没看，怎么知道是混了？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "温令姝",
+          "text": "我猜的。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "谢微仪看见“春风不入深门里”时，视线像被刺住。她吸气短促，拿纸的手指收紧，旧纸边角微微皱起。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "温令姝说“我猜的”时目光落在地上，不和谢微仪对视。她捧茶的手稳得不符合害怕的表象。"
+        }
+      ],
+      "choices": [
+        {
+          "id": "CH3-01A",
+          "label": "公开旧诗，让柳含章当场评",
+          "text": "把旧诗带回花庭，要求才名榜首评判。",
+          "choiceType": "quick_blade",
+          "effects": {
+            "evidence": 5,
+            "infamy": 3,
+            "soulStability": -3
+          },
+          "flags": [
+            "liu_center_pressure"
+          ],
+          "gainEvidence": [
+            "E3-01"
+          ],
+          "resultText": "柳含章立刻被推上中心位，情绪压力最大。",
+          "nextNodeId": "ep03_s03"
+        },
+        {
+          "id": "CH3-01B",
+          "label": "让众贵女先评，不点柳含章",
+          "text": "观察谁认出旧诗，谁急着定性。",
+          "choiceType": "slow_poison",
+          "effects": {
+            "evidence": 6,
+            "hiddenLine": 3,
+            "implication": 3
+          },
+          "flags": [
+            "zhao_gossip_habit_seen"
+          ],
+          "gainEvidence": [
+            "E3-01"
+          ],
+          "resultText": "赵清梧最先说“像偷来的诗”，暴露流言习惯。",
+          "nextNodeId": "ep03_s03"
+        },
+        {
+          "id": "CH3-01C",
+          "label": "先查诗源，暂不公开",
+          "text": "拓下纸纹，先看它与匿名信是否同源。",
+          "choiceType": "investigate",
+          "effects": {
+            "hiddenLine": 8,
+            "evidence": 3
+          },
+          "flags": [
+            "wen_uncertain"
+          ],
+          "gainEvidence": [
+            "E3-01"
+          ],
+          "resultText": "温令姝无法确认谢微仪是否顺着旧诗走。",
+          "nextNodeId": "ep03_s03"
+        }
+      ]
+    },
+    {
+      "id": "ep03_s03",
+      "type": "choice",
+      "title": "偷诗疑云",
+      "location": "花庭主位",
+      "time": "诗会中段",
+      "visualTone": "花庭明亮，旧纸被放在新诗旁。",
+      "characters": [
+        "xie-weiyi",
+        "shen-zhaowei",
+        "liu-hanzhang",
+        "lin-wanying"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "谢微仪把旧诗放到柳含章面前。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "谢微仪",
+          "text": "柳小姐才名最好，你来评。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "柳含章",
+          "text": "这诗……意象旧了些。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "赵清梧",
+          "text": "林晚萤书匣里的诗，怎会劳含章姐姐评？"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "裴玉鸾",
+          "text": "含章，你素来公正。"
+        },
+        {
+          "type": "narration",
+          "text": "当年的旧屋里，柳含章也这样站在人群侧边。她没有第一个开口，却在所有人等她一句话时，轻轻点了头。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "她当年也是这样，不先害人，只在最后补上一句。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "让她自己选。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "柳含章看见旧诗第一眼闪躲，第二眼被迫聚焦。脸色慢慢退白，手指停在诗纸半寸外，不敢碰。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "谢微仪把旧诗推前一寸，动作慢而轻。她说“是旧”时没有恨意，只有一种不给人逃开的平静。"
+        }
+      ],
+      "choices": [
+        {
+          "id": "CH3-02A",
+          "label": "逼柳含章当众作证",
+          "text": "要求柳含章明确回答：她是否见过林晚萤偷诗。",
+          "choiceType": "quick_blade",
+          "effects": {
+            "evidence": 8,
+            "infamy": 5,
+            "familyPressure": 3,
+            "mercy": -3
+          },
+          "flags": [
+            "liu_public_pressure"
+          ],
+          "resultText": "柳含章被迫公开表态，可能把责任推给裴玉鸾。",
+          "nextNodeId": "ep03_s04"
+        },
+        {
+          "id": "CH3-02B",
+          "label": "私下给她一次自救机会",
+          "text": "暂停诗会，让柳含章到侧廊回话。",
+          "choiceType": "mercy",
+          "effects": {
+            "mercy": 6,
+            "evidence": 4
+          },
+          "flags": [
+            "liu_given_exit",
+            "liu_betrayal_risk_1"
+          ],
+          "resultText": "柳含章获得退路，但她仍可能选择自保。",
+          "nextNodeId": "ep03_s04"
+        },
+        {
+          "id": "CH3-02C",
+          "label": "让清流夫人席看见她迟疑",
+          "text": "不逼她，只请夫人席记录柳含章评诗与证词。",
+          "choiceType": "borrow_knife",
+          "effects": {
+            "familyPressure": 8,
+            "evidence": 5,
+            "infamy": 3
+          },
+          "flags": [
+            "madam_seat_witness"
+          ],
+          "gainEvidence": [
+            "E3-04"
+          ],
+          "resultText": "柳含章最怕失去清流名声，迟疑会被夫人席看见。",
+          "nextNodeId": "ep03_s04"
+        }
+      ]
+    },
+    {
+      "id": "ep03_s04",
+      "type": "choice",
+      "title": "证词底稿",
+      "location": "兰台阁偏室",
+      "time": "诗会后",
+      "visualTone": "墨绿帷幕，旧卷夹层，烛光压低，朱批像暗红伤口。",
+      "characters": [
+        "xie-weiyi",
+        "shen-zhaowei",
+        "wen-lingshu"
+      ],
+      "blocks": [
+        {
+          "type": "dialogue",
+          "speaker": "谢微仪",
+          "text": "柳小姐，看见便说看见，没看见便说没看见。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "柳含章",
+          "text": "我愿信林姑娘清白，可这诗确在她匣中。"
+        },
+        {
+          "type": "narration",
+          "text": "不论在哪条分支里，柳含章都说出一句模糊证词。她没有直接杀人，却把低位者推回嫌疑里。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "她永远这样。话里留路，路上埋人。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "她怕的不是错，是被记错。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "柳含章开口前吸气两次，第一次失败，第二次才把“我确曾见过”说出来。泪不上脸，只在眼眶里打转。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "沈照微想立刻逼她认罪，谢微仪却只垂眼看证词底稿。右手按住袖口，声音在颅内说：等。"
+        }
+      ],
+      "choices": [
+        {
+          "id": "CH3-03A",
+          "label": "公开底稿，立刻压柳含章",
+          "text": "用底稿撕开柳含章的清流名声。",
+          "choiceType": "quick_blade",
+          "effects": {
+            "evidence": 8,
+            "infamy": 6,
+            "familyPressure": 5
+          },
+          "flags": [
+            "liu_breaks",
+            "liu_family_counter_fast"
+          ],
+          "gainEvidence": [
+            "E3-02"
+          ],
+          "resultText": "柳含章当场崩溃，但柳家会迅速反击。",
+          "nextNodeId": "ep03_s05"
+        },
+        {
+          "id": "CH3-03B",
+          "label": "暂留底稿，反钓裴玉鸾",
+          "text": "不公开，看谁急着毁掉底稿。",
+          "choiceType": "slow_poison",
+          "effects": {
+            "hiddenLine": 6,
+            "evidence": 5
+          },
+          "flags": [
+            "bait_with_testimony_draft",
+            "pei_alert_1"
+          ],
+          "gainEvidence": [
+            "E3-02"
+          ],
+          "resultText": "裴玉鸾或赵清梧可能派人找底稿来源。",
+          "nextNodeId": "ep03_s05"
+        },
+        {
+          "id": "CH3-03C",
+          "label": "交兰台复核，走制度记录",
+          "text": "要求郑月容登记底稿来源。",
+          "choiceType": "change_roster",
+          "effects": {
+            "roster": 6,
+            "evidence": 6
+          },
+          "flags": [
+            "zheng_alert_1"
+          ],
+          "gainEvidence": [
+            "E3-02"
+          ],
+          "resultText": "郑月容不得不留档，但可能调换副本。",
+          "nextNodeId": "ep03_s05"
+        }
+      ]
+    },
+    {
+      "id": "ep03_s05",
+      "type": "scene",
+      "title": "才名榜上升一位",
+      "location": "掌簿房",
+      "time": "黄昏",
+      "visualTone": "旧榜册、青金封皮、朱砂小注，夕光如旧纸黄。",
+      "characters": [
+        "xie-weiyi"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "谢微仪在旧卷匣夹层里摸到半页底稿。上面写着：我也愿信她清白，可我确曾见过那封信。"
+        },
+        {
+          "type": "narration",
+          "text": "底稿上的字迹很稳，没有临场慌乱的涂改。那不是被逼到台前的一句话，而是早就准备好的退路。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "她不是临时害怕，她早就写好了。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "也有人替她把这张纸留到今天。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "谢微仪指腹压住底稿里的“确曾见过”，眼神先冷，短暂发亮，最后又压回女傅的平静。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "郑月容看见底稿被取出，唇线压直。她没有立刻阻止，只把袖中的兰台钥印转了半圈。"
+        }
+      ],
+      "gainEvidence": [
+        "E3-03"
+      ],
+      "nextNodeId": "ep03_end"
+    },
+    {
+      "id": "ep03_end",
+      "type": "ending",
+      "title": "门外笑声",
+      "location": "昭文院侧门内",
+      "time": "夜",
+      "visualTone": "侧门狭窄，外面冷街灯，里面朱墙暗影。",
+      "characters": [
+        "xie-weiyi",
+        "shen-zhaowei",
+        "liu-hanzhang",
+        "zhao-qingwu"
+      ],
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "柳含章跪在侧门内。她没有白日那种从容。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "柳含章",
+          "text": "谢女傅，我知道你要什么。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "谢微仪",
+          "text": "我要真话。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "柳含章",
+          "text": "我当年是错了。可我不是第一个说她私通的人。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "柳含章",
+          "text": "那句话传到我这里时，已经像是真的了。我只是……我只是没敢反驳。"
+        },
+        {
+          "type": "narration",
+          "text": "“只是”两个字出口时，谢微仪眼前闪回沈照微跪在旧屋里。每个人都说“我只是听说”“我只是照规矩”“我只是没拦住”。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "沈照微",
+          "text": "她们每个人都说，只是。"
+        },
+        {
+          "type": "innerVoice",
+          "speaker": "谢微仪",
+          "text": "让她说完。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "谢微仪",
+          "text": "第一个是谁？"
+        },
+        {
+          "type": "narration",
+          "text": "门外忽然传来轻笑。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "柳含章侧门求情时不敢看谢微仪的眼睛，只看她袖口。她上前半步又停住，声音低得像体面终于裂开。"
+        },
+        {
+          "type": "performance",
+          "speaker": "微表情表演",
+          "text": "谢微仪没有安慰她，也没有痛快落刀。她只给柳含章一个选择，眼神停在冷静和怨恨之间。"
+        }
+      ]
+    }
+  ]
+}

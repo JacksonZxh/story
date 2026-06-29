@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectId": "ta-de-e-ming",
+  "title": "她的恶名",
+  "format": "interactive-episode-json",
+  "schemaUrl": "./episode.schema.json",
+  "defaultStartEpisodeId": "ep01",
+  "episodes": [
+    {
+      "episodeId": "ep01",
+      "episodeNumber": 1,
+      "title": "女傅归院",
+      "dataUrl": "./episodes/episode-01.json",
+      "status": "playable-draft"
+    },
+    {
+      "episodeId": "ep02",
+      "episodeNumber": 2,
+      "title": "第一堂女德课",
+      "dataUrl": "./episodes/episode-02.json",
+      "status": "playable-draft"
+    },
+    {
+      "episodeId": "ep03",
+      "episodeNumber": 3,
+      "title": "旧案重演",
+      "dataUrl": "./episodes/episode-03.json",
+      "status": "playable-draft"
+    }
+  ],
+  "globalVariables": [
+    "evidence",
+    "roster",
+    "infamy",
+    "implication",
+    "mercy",
+    "soulStability",
+    "hiddenLine",
+    "tutorCase",
+    "familyPressure",
+    "haremGame",
+    "luTrust"
+  ],
+  "loadingNotes": [
+    "网页先加载 manifest.json，再读取 episodes 中的 dataUrl。",
+    "每个节点由 startNodeId 进入，通过 nextNodeId 或 choices[].nextNodeId 推进。",
+    "变量变化由 choices[].effects 记录，前端可累加到全局存档。",
+    "证据收集由 node.gainEvidence 或 choices[].gainEvidence 记录。"
+  ]
+}
